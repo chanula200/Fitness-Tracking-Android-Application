@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Basic Colors -->
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    
+    <!-- Fit Sync Brand Colors - Unique Design System -->
+    <!-- Primary Brand Colors -->
+    <color name="brand_primary">#FF6B35</color> <!-- Vibrant Orange -->
+    <color name="brand_primary_dark">#E55A2B</color> <!-- Darker Orange -->
+    <color name="brand_secondary">#2E86AB</color> <!-- Deep Blue -->
+    <color name="brand_secondary_dark">#1F5F7A</color> <!-- Darker Blue -->
+    <color name="brand_accent">#A23B72</color> <!-- Magenta -->
+    <color name="brand_accent_dark">#8B2F5F</color> <!-- Darker Magenta -->
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_primary_start">#FF6B35</color> <!-- Orange -->
+    <color name="gradient_primary_end">#F7931E</color> <!-- Golden Orange -->
+    <color name="gradient_secondary_start">#2E86AB</color> <!-- Blue -->
+    <color name="gradient_secondary_end">#A23B72</color> <!-- Magenta -->
+    <color name="gradient_accent_start">#A23B72</color> <!-- Magenta -->
+    <color name="gradient_accent_end">#F7931E</color> <!-- Golden Orange -->
+    
+    <!-- Background System -->
+    <color name="bg_primary">#F8F9FA</color> <!-- Light Gray -->
+    <color name="bg_secondary">#FFFFFF</color> <!-- Pure White -->
+    <color name="bg_tertiary">#F1F3F4</color> <!-- Soft Gray -->
+    <color name="bg_dark">#1A1A1A</color> <!-- Dark Charcoal -->
+    <color name="bg_dark_secondary">#2D2D2D</color> <!-- Dark Gray -->
+    
+    <!-- Surface Colors -->
+    <color name="surface_light">#FFFFFF</color> <!-- White Surface -->
+    <color name="surface_dark">#2D2D2D</color> <!-- Dark Surface -->
+    <color name="surface_elevated">#FFFFFF</color> <!-- Elevated Surface -->
+    <color name="surface_overlay">#80000000</color> <!-- Overlay -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary">#1A1A1A</color> <!-- Dark Text -->
+    <color name="text_secondary">#6C757D</color> <!-- Medium Gray Text -->
+    <color name="text_tertiary">#ADB5BD</color> <!-- Light Gray Text -->
+    <color name="text_inverse">#FFFFFF</color> <!-- White Text -->
+    <color name="text_accent">#FF6B35</color> <!-- Orange Text -->
+    
+    <!-- Card Colors -->
+    <color name="card_background">#FFFFFF</color> <!-- Card Background -->
+    <color name="card_border">#E9ECEF</color> <!-- Card Border -->
+    <color name="card_shadow">#1A000000</color> <!-- Card Shadow -->
+    <color name="card_dark">#2D2D2D</color> <!-- Dark Card -->
+    
+    <!-- Button Colors -->
+    <color name="btn_primary">#FF6B35</color> <!-- Primary Button -->
+    <color name="btn_primary_pressed">#E55A2B</color> <!-- Primary Pressed -->
+    <color name="btn_secondary">#2E86AB</color> <!-- Secondary Button -->
+    <color name="btn_secondary_pressed">#1F5F7A</color> <!-- Secondary Pressed -->
+    <color name="btn_outline">#FF6B35</color> <!-- Outline Button -->
+    <color name="btn_text">#6C757D</color> <!-- Text Button -->
+    
+    <!-- Status Colors -->
+    <color name="status_success">#28A745</color> <!-- Success Green -->
+    <color name="status_warning">#FFC107</color> <!-- Warning Yellow -->
+    <color name="status_error">#DC3545</color> <!-- Error Red -->
+    <color name="status_info">#17A2B8</color> <!-- Info Blue -->
+    
+    <!-- Progress Colors -->
+    <color name="progress_primary">#FF6B35</color> <!-- Progress Primary -->
+    <color name="progress_secondary">#2E86AB</color> <!-- Progress Secondary -->
+    <color name="progress_background">#E9ECEF</color> <!-- Progress Background -->
+    <color name="progress_track">#F8F9FA</color> <!-- Progress Track -->
+    
+    <!-- Habit Category Colors -->
+    <color name="habit_fitness">#FF6B35</color> <!-- Fitness - Orange -->
+    <color name="habit_nutrition">#28A745</color> <!-- Nutrition - Green -->
+    <color name="habit_mindfulness">#A23B72</color> <!-- Mindfulness - Magenta -->
+    <color name="habit_sleep">#2E86AB</color> <!-- Sleep - Blue -->
+    <color name="habit_water">#17A2B8</color> <!-- Water - Cyan -->
+    
+    <!-- Mood Colors -->
+    <color name="mood_excellent">#28A745</color> <!-- Excellent - Green -->
+    <color name="mood_good">#FFC107</color> <!-- Good - Yellow -->
+    <color name="mood_okay">#FF6B35</color> <!-- Okay - Orange -->
+    <color name="mood_poor">#DC3545</color> <!-- Poor - Red -->
+    <color name="mood_terrible">#6C757D</color> <!-- Terrible - Gray -->
+    
+    <!-- Launch Screen Colors -->
+    <color name="launch_bg_start">#FF6B35</color> <!-- Launch Background Start -->
+    <color name="launch_bg_end">#2E86AB</color> <!-- Launch Background End -->
+    <color name="launch_text_primary">#FFFFFF</color> <!-- Launch Text Primary -->
+    <color name="launch_text_secondary">#F8F9FA</color> <!-- Launch Text Secondary -->
+    <color name="launch_button_bg">#FFFFFF</color> <!-- Launch Button Background -->
+    <color name="launch_button_text">#FF6B35</color> <!-- Launch Button Text -->
+    
+    <!-- Logo Colors -->
+    <color name="logo_background">#FFFFFF</color> <!-- Logo Background -->
+    <color name="logo_primary">#FF6B35</color> <!-- Logo Primary -->
+    <color name="logo_secondary">#2E86AB</color> <!-- Logo Secondary -->
+    <color name="logo_accent">#A23B72</color> <!-- Logo Accent -->
+    
+    <!-- Shadow Colors -->
+    <color name="shadow_light">#1A000000</color> <!-- Light Shadow -->
+    <color name="shadow_medium">#33000000</color> <!-- Medium Shadow -->
+    <color name="shadow_dark">#4D000000</color> <!-- Dark Shadow -->
+    
+    <!-- Divider Colors -->
+    <color name="divider_light">#E9ECEF</color> <!-- Light Divider -->
+    <color name="divider_dark">#495057</color> <!-- Dark Divider -->
+    
+    <!-- Legacy Colors for Backward Compatibility -->
+    <color name="wellness_primary">#FF6B35</color> <!-- Brand Primary -->
+    <color name="wellness_secondary">#2E86AB</color> <!-- Brand Secondary -->
+    <color name="launch_accent">#28A745</color> <!-- Launch Accent -->
+    <color name="launch_logo_background">#FFFFFF</color> <!-- Logo Background -->
+    <color name="launch_logo_heart">#FF6B35</color> <!-- Logo Heart -->
+    <color name="launch_logo_plus">#2E86AB</color> <!-- Logo Plus -->
+    <color name="launch_logo_accent">#A23B72</color> <!-- Logo Accent -->
+    
+    <!-- Additional Legacy Colors -->
+    <color name="background_light">#F8F9FA</color> <!-- Background Light -->
+    <color name="text_primary_light">#1A1A1A</color> <!-- Text Primary Light -->
+    <color name="text_secondary_light">#6C757D</color> <!-- Text Secondary Light -->
+    <color name="card_light">#FFFFFF</color> <!-- Card Light -->
+</resources>

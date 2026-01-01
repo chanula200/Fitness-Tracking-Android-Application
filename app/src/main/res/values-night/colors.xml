@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark Theme Colors - 60-30-10 Rule -->
+    
+    <!-- 60% - Primary/Base Colors (Dominant) -->
+    <color name="primary_60">#1A1A1A</color> <!-- Dark charcoal - 60% of the design -->
+    <color name="surface_60">#2D2D2D</color> <!-- Dark surfaces -->
+    
+    <!-- 30% - Secondary Colors (Supporting) -->
+    <color name="secondary_30">#1E3A8A</color> <!-- Deep blue - 30% of the design -->
+    <color name="accent_30">#0EA5E9</color> <!-- Bright blue accent -->
+    
+    <!-- 10% - Accent Colors (Highlights) -->
+    <color name="accent_10">#06B6D4</color> <!-- Bright cyan - 10% for highlights -->
+    
+    <!-- Background Colors -->
+    <color name="background_light">#121212</color> <!-- Very dark background -->
+    <color name="surface_light">#1E1E1E</color> <!-- Dark surface -->
+    
+    <!-- Text Colors -->
+    <color name="text_primary_light">#FFFFFF</color> <!-- White for dark theme -->
+    <color name="text_secondary_light">#B0B0B0</color> <!-- Light gray for dark theme -->
+    
+    <!-- Card Colors -->
+    <color name="card_light">#2D2D2D</color> <!-- Dark cards -->
+    <color name="card_elevation_light">#3A3A3A</color> <!-- Dark elevation -->
+    
+    <!-- Progress Colors -->
+    <color name="progress_background">#424242</color> <!-- Dark gray background -->
+    
+    <!-- Button Colors -->
+    <color name="button_primary">#06B6D4</color> <!-- Bright cyan for dark theme -->
+    <color name="button_secondary">#0EA5E9</color> <!-- Bright blue for dark theme -->
+    
+    <!-- Gradient Colors -->
+    <color name="gradient_start">#0097A7</color> <!-- Darker cyan start -->
+    <color name="gradient_end">#29B6F6</color> <!-- Medium blue end -->
+</resources>

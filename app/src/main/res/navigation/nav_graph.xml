@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.example.testapp.fragments.HabitsFragment"
+        android:label="@string/habits"
+        tools:layout="@layout/fragment_habits" />
+
+    <fragment
+        android:id="@+id/moodFragment"
+        android:name="com.example.testapp.fragments.MoodFragment"
+        android:label="@string/mood"
+        tools:layout="@layout/fragment_mood" />
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.testapp.fragments.DashboardFragment"
+        android:label="@string/dashboard"
+        tools:layout="@layout/fragment_dashboard" />
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.testapp.fragments.ProfileFragment"
+        android:label="@string/profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.testapp.fragments.SettingsFragment"
+        android:label="@string/settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

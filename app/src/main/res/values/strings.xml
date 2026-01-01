@@ -1,0 +1,88 @@
+<resources>
+    <string name="app_name">Fit Sync</string>
+    
+    <!-- Navigation -->
+    <string name="habits">Habits</string>
+    <string name="mood">Mood</string>
+    <string name="dashboard">Dashboard</string>
+    <string name="profile">Profile</string>
+    <string name="settings">Settings</string>
+    
+    <!-- Habits -->
+    <string name="add_habit">Add Habit</string>
+    <string name="edit_habit">Edit Habit</string>
+    <string name="delete_habit">Delete Habit</string>
+    <string name="habit_name">Habit Name</string>
+    <string name="habit_description">Description</string>
+    <string name="target_count">Target Count</string>
+    <string name="unit">Unit</string>
+    <string name="completed">Completed</string>
+    <string name="not_completed">Not Completed</string>
+    <string name="mark_complete">Mark Complete</string>
+    <string name="mark_incomplete">Mark Incomplete</string>
+    
+    <!-- Mood -->
+    <string name="how_are_you_feeling">How are you feeling?</string>
+    <string name="add_mood">Add Mood</string>
+    <string name="mood_note">Add a note (optional)</string>
+    <string name="mood_history">Mood History</string>
+    <string name="today">Today</string>
+    <string name="this_week">This Week</string>
+    <string name="this_month">This Month</string>
+    
+    <!-- Dashboard -->
+    <string name="daily_progress">Daily Progress</string>
+    <string name="steps_today">Steps Today</string>
+    <string name="hydration_reminder">Hydration Reminder</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="add_water">Add Water</string>
+    <string name="log_mood">Log Mood</string>
+    <string name="complete_habit">Complete Habit</string>
+    
+    <!-- Settings -->
+    <string name="notifications">Notifications</string>
+    <string name="hydration_reminders">Hydration Reminders</string>
+    <string name="reminder_interval">Reminder Interval (minutes)</string>
+    <string name="start_time">Start Time</string>
+    <string name="end_time">End Time</string>
+    <string name="step_counting">Step Counting</string>
+    <string name="shake_detection">Shake Detection</string>
+    <string name="widget_settings">Widget Settings</string>
+    
+    <!-- Common -->
+    <string name="save">Save</string>
+    <string name="cancel">Cancel</string>
+    <string name="delete">Delete</string>
+    <string name="edit">Edit</string>
+    <string name="add">Add</string>
+    <string name="ok">OK</string>
+    <string name="yes">Yes</string>
+    <string name="no">No</string>
+    <string name="enabled">Enabled</string>
+    <string name="disabled">Disabled</string>
+    
+    <!-- Notifications -->
+    <string name="hydration_reminder_title">Time to hydrate! 💧</string>
+    <string name="hydration_reminder_text">Don\'t forget to drink water to stay healthy!</string>
+    <string name="habit_reminder_title">Complete your habits! ✅</string>
+    <string name="habit_reminder_text">You have pending habits to complete today.</string>
+    
+    <!-- Widget -->
+    <string name="wellness_widget">Wellness Widget</string>
+    <string name="today_completion">Today\'s Completion</string>
+    <string name="tap_to_open">Tap to open app</string>
+    
+    <!-- Error messages -->
+    <string name="error_loading_data">Error loading data</string>
+    <string name="error_saving_data">Error saving data</string>
+    <string name="permission_denied">Permission denied</string>
+    <string name="feature_unavailable">This feature is not available</string>
+    
+    <!-- Launch Screen -->
+    <string name="launch_tagline">Sync your fitness journey with smart habits and mood tracking</string>
+    <string name="get_started">Get Started</string>
+    <string name="feature_mood_tracking">Track your daily mood and emotions</string>
+    <string name="feature_habit_tracking">Build healthy habits with smart reminders</string>
+    <string name="feature_wellness_insights">Get insights into your fitness patterns</string>
+    
+</resources>

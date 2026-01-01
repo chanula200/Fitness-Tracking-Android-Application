@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle with Gradient Effect -->
+    <path
+        android:fillColor="@color/logo_background"
+        android:pathData="M60,10C32.39,10 10,32.39 10,60s22.39,50 50,50s50,-22.39 50,-50S87.61,10 60,10z"/>
+    
+    <!-- Inner Circle -->
+    <path
+        android:fillColor="@color/bg_tertiary"
+        android:pathData="M60,25A35,35 0 1,1 60,95A35,35 0 1,1 60,25z"/>
+    
+    <!-- Heart Shape -->
+    <path
+        android:fillColor="@color/logo_primary"
+        android:pathData="M60,85C60,85 35,65 35,52C35,44 42,38 50,38C54,38 57,40 60,43C63,40 66,38 70,38C78,38 85,44 85,52C85,65 60,85 60,85z"/>
+    
+    <!-- Plus Sign -->
+    <path
+        android:fillColor="@color/logo_secondary"
+        android:pathData="M57,57h6v6h6v6H63v6H57V69H51V63h6V57z"/>
+    
+</vector>

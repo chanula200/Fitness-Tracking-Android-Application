@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="120dp"
+    android:height="120dp"
+    android:viewportWidth="120"
+    android:viewportHeight="120">
+    
+    <!-- Background Circle -->
+    <path
+        android:fillColor="@color/logo_background"
+        android:pathData="M60,10C32.39,10 10,32.39 10,60s22.39,50 50,50s50,-22.39 50,-50S87.61,10 60,10z"/>
+    
+    <!-- Heart Shape -->
+    <path
+        android:fillColor="@color/logo_primary"
+        android:pathData="M60,85C60,85 30,60 30,45C30,35 38,28 48,28C53,28 57,30 60,33C63,30 67,28 72,28C82,28 90,35 90,45C90,60 60,85 60,85z"/>
+    
+    <!-- Plus Sign in Heart -->
+    <path
+        android:fillColor="@color/logo_secondary"
+        android:pathData="M57,52h6v6h6v6H63v6H57V70H51V64h6V52z"/>
+    
+    <!-- Small decorative dots -->
+    <path
+        android:fillColor="@color/logo_accent"
+        android:pathData="M25,22A3,3 0 1,1 25,28A3,3 0 1,1 25,22z"/>
+    
+    <path
+        android:fillColor="@color/logo_accent"
+        android:pathData="M95,22A3,3 0 1,1 95,28A3,3 0 1,1 95,22z"/>
+    
+    <path
+        android:fillColor="@color/logo_accent"
+        android:pathData="M25,92A3,3 0 1,1 25,98A3,3 0 1,1 25,92z"/>
+    
+    <path
+        android:fillColor="@color/logo_accent"
+        android:pathData="M95,92A3,3 0 1,1 95,98A3,3 0 1,1 95,92z"/>
+    
+</vector>
